@@ -72,3 +72,8 @@ Confirme o agendamento e veja em "Meus Horários"
 
 Clique em "Área do Barbeiro" (acesso direto) — ou login admin / admin
 Painel com estatísticas, agenda, gerenciar serviços, clientes e relatórios
+
+
+melhorei ,usando firebase para cria uma  conta adm e um banco dados dele na versão gratuita 
+corrigir alguns bugs ,porem ainda tenho que cria um autenticado em token para chega no email.
+tenho que corrigir o bug no wpp para os numero de telefone ir certo 
